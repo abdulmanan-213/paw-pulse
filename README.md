@@ -772,4 +772,20 @@ If you found this project useful or interesting, consider giving the repository 
 
 ---
 
+# 📌 Project Status
+
+**Status:** 🚧 Frontend Project / Portfolio Project
+
+**Version:** `1.0.0`
+
+**Technology:** HTML5 + CSS3 + Vanilla JavaScript
+
+---
+
+## 🐾 PawPulse
+
+> **Better care. Healthier pets. Happier companions.** 🐶🐱
+
+Made with ❤️ for pets and their owners.
+
 
